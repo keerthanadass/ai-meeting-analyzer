@@ -1,0 +1,4 @@
+Alice: We should launch the product next week.
+Bob: I will handle backend development.
+Charlie: I think we need more testing before launch.
+Alice: Testing must be completed by Friday.
